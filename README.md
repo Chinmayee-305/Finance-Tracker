@@ -30,3 +30,6 @@ Finance_Tracker
 ├── anomaly_detection.py # Unusual spending detection
 ├── insights.py # Monthly summaries
 └── visualization.py # Expense distribution chart
+
+---
+To run: streamlit run app.py
